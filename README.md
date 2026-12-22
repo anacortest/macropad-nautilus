@@ -19,3 +19,7 @@ Real shortcuts require the Macro Deck input backend and a working ydotool daemon
 ## Develop
 
 Edit `manifest.json` for the toolbar and application identifiers, and `profile.json` for panels and matching rules. Run `python3 test.py` with macro-deckd and macro-deckctl on PATH. Pass the main project's config/example.json as an optional argument to exercise restore. The test builds the archive and runs an isolated mock daemon.
+
+## License
+
+This profile and its build and test scripts can be redistributed and modified under the [GNU General Public License](LICENSE), version 3 or any later version (`GPL-3.0-or-later`).

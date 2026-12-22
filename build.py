@@ -14,7 +14,7 @@ def build():
         raise ValueError("Check application identifiers and profile root")
     output = ROOT / "nautilus.macrodeck"
     with ZipFile(output, "w") as archive:
-        for name in ("manifest.json", "profile.json", "README.md"):
+        for name in ("manifest.json", "profile.json", "README.md", "LICENSE"):
             archive.writestr(ZipInfo(name), (ROOT / name).read_bytes(), ZIP_DEFLATED)
     return output
 
