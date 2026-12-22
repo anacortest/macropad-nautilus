@@ -1,0 +1,64 @@
+{
+  "format": 1,
+  "root": "nautilus_root",
+  "author": "Macro Deck",
+  "version": "1.0",
+  "description": "GNOME Files navigation, file actions, tabs and views",
+  "applications": [
+    {
+      "match_desktop": "(?i)^(org[.]gnome[.])?nautilus[.]desktop$"
+    },
+    {
+      "match_gtk": "(?i)^org[.]gnome[.]nautilus$"
+    },
+    {
+      "match_app": "(?i)^(org[.]gnome[.])?nautilus$"
+    }
+  ],
+  "dependencies": [
+    "GNOME Files (Nautilus)",
+    "Macro Deck with GNOME Wayland shortcut support"
+  ],
+  "compatibility": {
+    "config": 1
+  },
+  "icon": "system-file-manager-symbolic",
+  "toolbar": [
+    {
+      "id": "files_back",
+      "label": "Back",
+      "icon": "go-previous-symbolic",
+      "action": {
+        "type": "shortcut",
+        "combo": "Alt+Left"
+      }
+    },
+    {
+      "id": "files_forward",
+      "label": "Forward",
+      "icon": "go-next-symbolic",
+      "action": {
+        "type": "shortcut",
+        "combo": "Alt+Right"
+      }
+    },
+    {
+      "id": "files_up",
+      "label": "Parent folder",
+      "icon": "go-up-symbolic",
+      "action": {
+        "type": "shortcut",
+        "combo": "Alt+Up"
+      }
+    },
+    {
+      "id": "files_home",
+      "label": "Home folder",
+      "icon": "go-home-symbolic",
+      "action": {
+        "type": "shortcut",
+        "combo": "Alt+Home"
+      }
+    }
+  ]
+}

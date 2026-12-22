@@ -1,0 +1,269 @@
+{
+  "panels": {
+    "nautilus_root": {
+      "title": "Files",
+      "buttons": [
+        {
+          "id": "files_location",
+          "label": "Location",
+          "icon": "folder-open-symbolic",
+          "action": {
+            "type": "shortcut",
+            "combo": "Ctrl+L"
+          }
+        },
+        {
+          "id": "files_search",
+          "label": "Search",
+          "icon": "system-search-symbolic",
+          "action": {
+            "type": "shortcut",
+            "combo": "Ctrl+F"
+          }
+        },
+        {
+          "id": "files_folder",
+          "label": "New folder",
+          "icon": "folder-new-symbolic",
+          "action": {
+            "type": "shortcut",
+            "combo": "Ctrl+Shift+N"
+          }
+        },
+        {
+          "id": "files_rename",
+          "label": "Rename",
+          "icon": "document-edit-symbolic",
+          "action": {
+            "type": "shortcut",
+            "combo": "F2"
+          }
+        },
+        {
+          "id": "files_cut",
+          "label": "Cut",
+          "icon": "edit-cut-symbolic",
+          "action": {
+            "type": "shortcut",
+            "combo": "Ctrl+X"
+          }
+        },
+        {
+          "id": "files_copy",
+          "label": "Copy",
+          "icon": "edit-copy-symbolic",
+          "action": {
+            "type": "shortcut",
+            "combo": "Ctrl+C"
+          }
+        },
+        {
+          "id": "files_paste",
+          "label": "Paste",
+          "icon": "edit-paste-symbolic",
+          "action": {
+            "type": "shortcut",
+            "combo": "Ctrl+V"
+          }
+        },
+        {
+          "id": "files_undo",
+          "label": "Undo",
+          "icon": "edit-undo-symbolic",
+          "action": {
+            "type": "shortcut",
+            "combo": "Ctrl+Z"
+          }
+        },
+        {
+          "id": "files_all",
+          "label": "Select all",
+          "icon": "edit-select-all-symbolic",
+          "action": {
+            "type": "shortcut",
+            "combo": "Ctrl+A"
+          }
+        },
+        {
+          "id": "files_info",
+          "label": "Properties",
+          "icon": "document-properties-symbolic",
+          "action": {
+            "type": "shortcut",
+            "combo": "Alt+Enter"
+          }
+        },
+        {
+          "id": "files_hidden",
+          "label": "Hidden files",
+          "icon": "view-reveal-symbolic",
+          "action": {
+            "type": "shortcut",
+            "combo": "Ctrl+H"
+          }
+        },
+        {
+          "id": "files_reload",
+          "label": "Refresh",
+          "icon": "view-refresh-symbolic",
+          "action": {
+            "type": "shortcut",
+            "combo": "Ctrl+R"
+          }
+        },
+        {
+          "id": "files_bookmark",
+          "label": "Bookmark",
+          "icon": "bookmark-new-symbolic",
+          "action": {
+            "type": "shortcut",
+            "combo": "Ctrl+D"
+          }
+        },
+        {
+          "id": "files_everywhere",
+          "label": "Search all",
+          "icon": "edit-find-symbolic",
+          "action": {
+            "type": "shortcut",
+            "combo": "Ctrl+Shift+F"
+          }
+        },
+        {
+          "id": "files_tabs",
+          "label": "Tabs",
+          "icon": "tab-new-symbolic",
+          "action": {
+            "type": "stack_op",
+            "op": "push",
+            "panel": "nautilus_tabs"
+          }
+        },
+        {
+          "id": "files_view",
+          "label": "View",
+          "icon": "view-grid-symbolic",
+          "action": {
+            "type": "stack_op",
+            "op": "push",
+            "panel": "nautilus_view"
+          }
+        }
+      ]
+    },
+    "nautilus_tabs": {
+      "title": "Tabs and windows",
+      "buttons": [
+        {
+          "id": "files_new",
+          "label": "New tab",
+          "icon": "tab-new-symbolic",
+          "action": {
+            "type": "shortcut",
+            "combo": "Ctrl+T"
+          }
+        },
+        {
+          "id": "files_open",
+          "label": "Open in tab",
+          "icon": "folder-open-symbolic",
+          "action": {
+            "type": "shortcut",
+            "combo": "Ctrl+Enter"
+          }
+        },
+        {
+          "id": "files_window",
+          "label": "New window",
+          "icon": "window-new-symbolic",
+          "action": {
+            "type": "shortcut",
+            "combo": "Ctrl+N"
+          }
+        },
+        {
+          "id": "files_restore",
+          "label": "Reopen tab",
+          "icon": "edit-undo-symbolic",
+          "action": {
+            "type": "shortcut",
+            "combo": "Ctrl+Shift+T"
+          }
+        },
+        {
+          "id": "files_close",
+          "label": "Close tab",
+          "icon": "window-close-symbolic",
+          "action": {
+            "type": "shortcut",
+            "combo": "Ctrl+W"
+          }
+        }
+      ]
+    },
+    "nautilus_view": {
+      "title": "View",
+      "buttons": [
+        {
+          "id": "files_list",
+          "label": "List",
+          "icon": "view-list-symbolic",
+          "action": {
+            "type": "shortcut",
+            "combo": "Ctrl+1"
+          }
+        },
+        {
+          "id": "files_grid",
+          "label": "Grid",
+          "icon": "view-grid-symbolic",
+          "action": {
+            "type": "shortcut",
+            "combo": "Ctrl+2"
+          }
+        },
+        {
+          "id": "files_zoom_in",
+          "label": "Zoom in",
+          "icon": "zoom-in-symbolic",
+          "action": {
+            "type": "shortcut",
+            "combo": "Ctrl+="
+          }
+        },
+        {
+          "id": "files_zoom_out",
+          "label": "Zoom out",
+          "icon": "zoom-out-symbolic",
+          "action": {
+            "type": "shortcut",
+            "combo": "Ctrl+-"
+          }
+        },
+        {
+          "id": "files_reset",
+          "label": "Reset zoom",
+          "icon": "zoom-original-symbolic",
+          "action": {
+            "type": "shortcut",
+            "combo": "Ctrl+0"
+          }
+        }
+      ]
+    }
+  },
+  "window_rules": [
+    {
+      "root_panel": "nautilus_root",
+      "match_desktop": "(?i)^(org[.]gnome[.])?nautilus[.]desktop$"
+    },
+    {
+      "root_panel": "nautilus_root",
+      "match_gtk": "(?i)^org[.]gnome[.]nautilus$"
+    },
+    {
+      "root_panel": "nautilus_root",
+      "match_app": "(?i)^(org[.]gnome[.])?nautilus$"
+    }
+  ]
+}
