@@ -1,5 +1,7 @@
 # GNOME Files for Macro Deck
 
+[![Donate with PayPal](https://img.shields.io/badge/Donate-PayPal-003087?logo=paypal&logoColor=white)](https://www.paypal.com/donate/?hosted_button_id=B9X7MVK25XRS6)
+
 Control Files (Nautilus) on GNOME Wayland without moving focus to the dock. The toolbar keeps Back, Forward, Parent and Home available in every panel. The main buttons cover locations, local and global search, bookmarks, new folders, rename, clipboard operations, undo, selection, properties, hidden files and refresh. **Tabs** manages tabs and windows. **View** changes the layout and zoom.
 
 ## Install
